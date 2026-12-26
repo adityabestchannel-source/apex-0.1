@@ -1,0 +1,6 @@
+{
+  "name": "APEX GP — 3D Circuit Racing",
+  "description": "High-detail 3D circuit car racing game with PBR supercars, procedural Grand Prix circuit, drift & nitro physics, AI rivals, and procedural engine audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
